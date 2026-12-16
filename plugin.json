@@ -1,0 +1,6 @@
+{
+  "name": "lz-stack",
+  "version": "0.1.0",
+  "description": "Personal Copilot skills and writing conventions.",
+  "skills": ["./skills/"]
+}
