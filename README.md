@@ -17,6 +17,9 @@ Personal, portable agent skills.
 | `lz-skills` | Routing map and authoring rules for deciding where skills belong and keeping them lean and portable. |
 | `lz-jira-attachments` | Upload files to Jira issues and embed before/after screenshots inline in comments or descriptions. |
 | `lz-clean-build-outputs` | Remove recognized untracked build-output directories from isolated session worktrees. |
+| `lz-discuss` | Strictly read-only design and brainstorming mode for exploring options before implementing. |
+| `lz-draft` | Chat-only drafting mode for tickets, comments, PR descriptions, docs, and messages before posting or saving. |
+| `lz-verify` | Pre-handoff verification checklist covering live end-to-end checks, before/after UI screenshots, and CI/deployment impact. |
 
 ## Install
 
