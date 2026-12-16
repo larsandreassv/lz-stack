@@ -2,6 +2,13 @@
 
 Personal, portable agent skills.
 
+## Highlights
+
+- **Consistent voice everywhere:** `lz-writing` applies concise, scannable prose and structured reference tables across docs, tickets, handoffs, and summaries.
+- **Zero-drift local sync:** Per-skill junctions/symlinks let edits made during a session land directly in git.
+- **Drop-in sharing:** Packaged with `plugin.json` so others can install and update directly from GitHub.
+- **Portable by default:** No hardcoded user paths, machine paths, or company-specific config.
+
 ## Skills
 
 | Skill | Purpose |
