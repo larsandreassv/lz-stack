@@ -15,6 +15,8 @@ Personal, portable agent skills for concise technical writing and skill organiza
 | --- | --- |
 | `lz-writing` | Preferred general writing style, with format-specific references (such as `references/repository-docs.md`). |
 | `lz-skills` | Routing map and authoring rules for deciding where skills belong and keeping them lean and portable. |
+| `lz-jira-attachments` | Upload files to Jira issues and embed before/after screenshots inline in comments or descriptions. |
+| `lz-clean-build-outputs` | Remove recognized untracked build-output directories from isolated session worktrees. |
 
 ## Installation & Setup
 
