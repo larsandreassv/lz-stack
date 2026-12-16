@@ -16,6 +16,7 @@ Whenever the user reacts to a tone, structure, phrasing pattern, or format choic
 
 ### 1. Concise & scannable
 - Get to the point quickly. Cut filler, throat-clearing, repetition, and anything the reader already knows or can look up faster elsewhere.
+- Match length and structure to the size of the subject — don't force a full template or multi-option setup onto something small, and lead with the simplest path.
 - Prefer short, plain titles and headings.
 - Avoid bloated tables, exhaustive dumps, and prose that merely narrates what something already shows.
 
