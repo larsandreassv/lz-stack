@@ -10,7 +10,7 @@ This is the user's preferred style for writing in general. Apply these principle
 
 ## Living convention
 
-Whenever the user reacts to a tone, structure, phrasing pattern, or format choice while drafting or reviewing text, **name the principle behind the reaction and ask for confirmation before editing this skill (`~/.copilot/skills/lz-writing/`)**. Never edit the skill silently. Prune stale rules when adding new ones so this file stays short.
+Whenever the user expresses an opinion on writing — tone, structure, verbosity, phrasing, or format — **show the exact rule you want to add, change, or remove and ask for confirmation before editing this skill**. Never edit the skill silently. Prune stale rules when adding new ones so this file stays short.
 
 ## Core Principles
 
