@@ -20,6 +20,7 @@ Third-party skills installed from other authors stay in `~/.copilot/skills/` unt
 
 ## Authoring Rules
 
+- **Don't duplicate repo docs as skills:** If a workflow already lives in `docs/` or `README.md`, link to it from `AGENTS.md` instead of copying it into `.github/skills/`. Reserve skills for reusable cross-repo habits or strict mode/tool guardrails.
 - **Ask before editing:** Never modify an existing skill silently. Name the proposed rule or change and get confirmation first.
 - **Keep skills portable:** Never hardcode user-specific or machine-specific paths, usernames, or internal URLs in shareable skills. Use relative paths, `~`, or resolve paths dynamically from the skill's own location.
 - **Keep `SKILL.md` short (~50–80 lines):** Put universal principles in `SKILL.md` and push format- or domain-specific checklists into `references/*.md` so they load only when needed.
