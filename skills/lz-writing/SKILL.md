@@ -33,7 +33,7 @@ Whenever the user expresses an opinion on writing — tone, structure, verbosity
 ### 4. Right format for the content
 - **Calm, plain language for concepts and flows:** Tell the story simply without unnecessary jargon.
 - **Tables or bullet points for structured reference:** Never explain structured items (settings, options, parameters, checklists, comparisons) in conversational prose — use crisp tables or bullets.
-- **Visuals only when they help:** Include a simple diagram or chart only when it makes a relationship or flow clearer than a few lines of text.
+- **Visuals only when they help:** Include a simple diagram or chart only when it makes a relationship or flow clearer than a few lines of text. For architecture diagrams, prefer a left-to-right flow, group internal components inside a boundary, and attach external connections to the boundary rather than wiring every external node directly to internals.
 
 ## Quick Examples
 
